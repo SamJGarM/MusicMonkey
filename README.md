@@ -10,7 +10,7 @@
 
 ![Music Monkey](https://i.imgur.com/7T0l5ZI.png)
 
-Welcome to Music Monkey, your friendly music companion on Discord! Enhance your gaming sessions with seamless music playback and a variety of cool features.
+Welcome to **Music Monkey**, your friendly music companion on Discord! Enhance your gaming sessions with seamless music playback and a variety of cool features.
 
 ## Table of Contents
 - [Features](#features)
@@ -163,7 +163,7 @@ If you've encountered a bug, open an [issue](https://github.com/NoahSKipp/Music-
 ## Authors
 
 - **Noah Samuel Kipp**
-- **Samuel Jaden Garcia Munoz**
+- **Samuel Jaden García Muñoz**
 
 ## License
 
